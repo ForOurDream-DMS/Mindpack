@@ -34,6 +34,9 @@ Mindpack sits in the middle:
 
 ## Quickstart: conversation logs to an ontology pack
 
+For a step-by-step example, [review one rule](docs/review-one-rule.md) and check
+that a second suggestion stays out of the compiled pack.
+
 Mindpack can treat LLM conversations as raw source material, extract explicit ontology candidates, and compile only approved records into a portable runtime pack. This keeps raw chat logs out of the compiled pack by default.
 
 From the repository root:
